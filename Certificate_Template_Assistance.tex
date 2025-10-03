@@ -1,0 +1,158 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[left=1.0cm,right=1.5cm,top=1.5cm,bottom=1.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{pdflscape} % For landscape page
+\usepackage{setspace}
+\usepackage{wallpaper}
+
+% Folder of Images and definition of colors
+\graphicspath{{Images}}
+\definecolor{title}{RGB}{180,0,0}
+\definecolor{other}{RGB}{171,0,255}
+\definecolor{name}{RGB}{255,0,0}
+
+% Strings changed by Python for each assistant
+\def\strname{<NAME>}
+\def\strcontribution{<CONTRIBUTION>}
+\def\strtitle{<TITLE>}
+
+
+% Background Image
+\TileWallPaper{1\paperwidth}{1\paperheight}{Background_Image.png}
+
+% Signature macro
+\def\signature#1#2{
+	\parbox[b]{2.54cm}{\smash{#1}\vskip-5pt}
+	\hfill \parbox[t]{7.11cm}
+	{\shortstack{\vrule width 7.11cm height 0.4pt\\\Large#2}}
+}
+\def\sigskip{\vskip1.0cm plus 0.2cm}
+\def\beginskip{\vskip1.49cm plus 0.2cm}
+
+\def\name{{\Huge\bfseries\color{name}\MakeUppercase{\strname{}}}}
+\def\contribution{\Huge{\bfseries\color{other}\MakeUppercase{\strcontribution{}}}}
+\def\title{\Huge{\bfseries\color{other}\MakeUppercase{\strtitle{}}}}
+
+\begin{document}
+	
+\thispagestyle{empty}
+\begin{landscape}
+\noindent
+% Left Logo ===========================
+\begin{minipage}[l]{1.5in}
+	\includegraphics[width=1\linewidth]{University_Logo.png}
+\end{minipage}%
+\hfill
+% Center Text =========================
+\begin{minipage}[c]{5in}
+	{\centering
+		{\huge
+			\bfseries{Science University of Bearville}
+		} \\
+		{\huge
+			\bfseries\color{title}{
+				XVI Science Researchers in Scientific Issues Workshop
+		}
+		}\\
+		\par
+	}
+\end{minipage}%
+\hfill
+% Right Logo ==========================
+\begin{minipage}[r]{1.5in}
+	\includegraphics[width=0.5\linewidth]{Bear.png}
+\end{minipage}%
+\vskip1em
+
+% Left Ghost Logo =====================
+\begin{minipage}[l]{1.5in}
+\end{minipage}%
+\hfill
+% Center Text =========================
+\begin{minipage}[c]{6.5in}
+	{\centering
+		{{\Huge\bfseries {Certificate of Participation}}\par
+			\vskip0.5em
+			\par}}
+\end{minipage}%
+\hfill
+% Right Ghost Logo ====================
+\begin{minipage}[r]{1.5in}
+\end{minipage}%
+\vskip1.8em
+
+% Main text of the certificate ========
+\begin{center}
+\doublespacing{
+\Huge{
+	We certify that \name{} assisted to the XVI Science Researchers in 
+	Scientific Issues Workshop held in the Science University of Bearville.
+}
+}
+\end{center}
+
+\noindent
+%\beginskip
+{\vfil
+	\begin{minipage}[l]{2.8in}
+		\sigskip 
+		\signature{
+			\centering	
+			\hfill
+			\includegraphics[width=7.11cm]{Signature_A.png}}
+			{Dr. Smart}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[c]{2.8in}
+		\sigskip 
+		\signature{\includegraphics[width=7.11cm]{Signature_B.png}}{Dr. Clever}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[r]{2.8in}
+		\sigskip 
+		\signature{\includegraphics[width=7.11cm]{Signature_C.png}}{The Doctor}
+	\end{minipage}%
+}
+%=============================
+\vskip1em
+% GEFAM Titling ==============
+\begin{minipage}[l]{1in}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{6in}
+	\Huge
+	\centering{Scientific Joint-Group of Science Institutions}
+\end{minipage}%
+\hfill
+\begin{minipage}[r]{1in}
+\end{minipage}%
+\\
+\begin{minipage}[l]{1in}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{6in}
+	\begin{minipage}[l]{2.8in}
+		\includegraphics[width=\linewidth]{RSS_Logo.png} \\
+		\huge
+		\centering{
+			Royal Society of Science
+		}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[r]{2.8in}
+		\includegraphics[width=\linewidth]{NRSS_Logo.png} \\
+		\huge
+		\centering{
+			Non-Royal Society of Science
+		}
+	\end{minipage}%
+\end{minipage}%
+\hfill
+\begin{minipage}[r]{1in}
+\end{minipage}
+\pagebreak
+\end{landscape}	
+\end{document}
